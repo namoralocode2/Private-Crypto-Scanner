@@ -71,9 +71,7 @@
   },
   "DIGEST_DATE": "2026-11-03",
   "telegram_update_offset": 103960758,
-  "HEARTBEAT_2026-11-22": true,
   "HEARTBEAT_2026-11-23": true,
-  "BLOCK_FET/USD_1795392000": true,
   "HEARTBEAT_2026-11-24": true,
   "HEARTBEAT_2026-11-25": true,
   "BLOCK_BTC/GBP_1795608000": true,
@@ -148,5 +146,6 @@
   "BLOCK_ARB/USD_1796472000": true,
   "BLOCK_ETH/GBP_1796486400": true,
   "BLOCK_ARB/USD_1796486400": true,
-  "HEARTBEAT_2026-12-06": true
+  "HEARTBEAT_2026-12-06": true,
+  "HEARTBEAT_2026-12-07": true
 }
